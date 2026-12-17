@@ -673,7 +673,7 @@ export const awards: Award[] = [
     icon: "🏆",
     title: "Grand Prize Winner",
     org: "NC State VenturePack 2025",
-    detail: "Won $12,000 in non-dilutive funding for KAIRS.",
+    detail: "Won $12,500 in non-dilutive funding for KAIRS.",
     tier: "gold",
   },
   {
