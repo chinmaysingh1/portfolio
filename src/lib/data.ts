@@ -37,17 +37,17 @@ export const projects: Project[] = [
     title: "KAIRS",
     award: "🏆 $44.7k Won",
     blurb:
-      "Co-Founder. Developing an AI-enabled knee rehabilitation sleeve that tracks patient recovery between clinic visits. Undergraduate Runner-Up: 2026 Collegiate Inventors Competition. Winner: NC State VenturePack Grand Prize 2025. Global First Runner-Up: 2024 Medtronic/BMES Student Design Competition.",
-    tech: ["C++", "PyTorch", "Medical Device Design", "Hardware Development"],
+      "Co-Founder, Jul 2024 to Present. A wearable knee sleeve that tracks how a patient's knee actually moves during at-home rehab, so clinicians can see recovery between visits. Undergraduate Runner-Up: 2026 Collegiate Inventors Competition. 2nd Place and People's Choice: 2026 UNC Gillings Pitch Competition. Winner: NC State VenturePack Grand Prize 2025. Global First Runner-Up: 2024 Medtronic/BMES Student Design Competition.",
+    tech: ["C++", "ESP32-C6", "BLE", "Python", "Medical Device Design"],
     glow: "blue",
     size: "large",
     modal: {
       gradient: "blue",
       tag: "Startup Venture • Medical Device",
-      title: "KAIRS: Knee AI Rehab Sleeve",
+      title: "KAIRS: Knee Artificial Intelligence Rehabilitation Sleeve",
       image: "/assets/KAIRS_Pitch.webp",
       imageAlt: "KAIRS Device",
-      skills: ["🤖 TensorFlow", "🐍 Python", "📡 IMU Sensors", "⚡ PCB Design"],
+      skills: ["🔌 C++ / ESP32-C6", "🐍 Python", "📡 IMU Sensor Fusion", "📶 Bluetooth Low Energy"],
       sections: [
         {
           title: "The Unmet Clinical Need",
@@ -58,19 +58,29 @@ export const projects: Project[] = [
         {
           title: "The Solution",
           paragraphs: [
-            "I co-founded KAIRS to build a wearable sleeve integrated with IMU sensors and a machine learning model to interpret the data collected from the sensors, and develop a recovery protocol/assist clinicians with their decision-making accordingly. My primary technical contribution was engineering the sleeve equipped with sensors, which is incorporated with an ESP-32 to track range-of-motion and exercise form in real-time.",
-            "Over the past two years, our team has completed 100+ customer discovery interviews to shape what we're building.",
+            "KAIRS (Knee Artificial Intelligence Rehabilitation Sleeve) is a wearable knee sleeve that tracks how a patient's knee actually moves during at-home rehab, so clinicians can see recovery between visits instead of relying on check-ins. I co-founded it in July 2024.",
+          ],
+        },
+        {
+          title: "My Contributions",
+          list: [
+            "Wrote all device firmware in C++ (PlatformIO, ESP32-C6) across 5 prototypes: dual IMUs at 200 Hz, Bluetooth Low Energy streaming to a mobile app, 12-hour battery.",
+            "Knee flexion tracks a goniometer within 2° mean absolute error in pilot testing.",
+            "Co-developing the recovery score, which combines knee kinematics with psychological readiness to return to sport (ACL-RSI).",
+            "Ran 100+ customer discovery interviews with orthopedic surgeons, physical therapists, and physiatrists.",
+            "Wrote the patentability and prior-art analysis (19 verified references).",
           ],
         },
         {
           title: "Impact & Awards",
           list: [
-            "$42,500 Funding: Secured non-dilutive, equity-free funding.",
+            "$44,700 Funding: Non-dilutive, from 8 pitch competitions plus a 1789 Student Venture Fund grant.",
+            "2nd Place and People's Choice: 2026 UNC Gillings Pitch Competition.",
             "Undergraduate Runner-Up: 2026 Collegiate Inventors Competition, presented to National Inventors Hall of Fame inductees and USPTO officials at USPTO headquarters in Alexandria, Virginia.",
             "Student Venture Fund: UNC-Chapel Hill 2026 Student Venture Fund recipient.",
             "Grand Champion: NC State VenturePack Challenge 2025 (also voted Audience's Choice Winner).",
             "First Place: Winner of i4 competition at 2026 UNC/NCSU Lampe Joint Department of Biomedical Engineering Design Symposium.",
-            "Audience Choice: Joan and Chester Luby Pitch Competition 2026.",
+            "Viewer's Choice Award: 2026 Joan and Chester Luby Pitch Competition (Innovate Carolina).",
             "Global Runner-Up: 2nd Place at 2024 BMES/Medtronic Student Design Competition.",
             "Second Place: 2nd place at the 2025 NC State Wolf Den Competition.",
             "Top 8 Worldwide: Finalist in the Digital Health Track at the 2026 Johns Hopkins Healthcare Design Competition, selected from 568 teams across 43 countries.",
@@ -87,7 +97,7 @@ export const projects: Project[] = [
     title: "Cualli, LLC",
     award: "🥇 iGEM Gold • $10.7k Raised",
     blurb:
-      "Co-Founder & CFO. Translating our gold-medal UNC iGEM probiotic into living medicine that filters PFAS from the body. Leading fundraising, product development, and business strategy.",
+      "Co-Founder & CFO, Oct 2026 to Present. Engineering probiotics that sequester PFAS (\"forever chemicals\") in the gut. Cualli spun out of UNC's 2025 iGEM project, where I led the wet lab team. 3rd Place: Carolina Pitch Fest 2026.",
     tech: ["Synthetic Biology", "Fundraising", "Business Strategy"],
     glow: "purple",
     size: "medium",
@@ -107,10 +117,13 @@ export const projects: Project[] = [
         {
           title: "The Venture",
           paragraphs: [
-            "I co-founded Cualli, LLC in January 2026 to carry our UNC iGEM research beyond the competition and toward translational impact with probiotics in therapeutics. As Co-Founder and CFO, I head fundraising, product development, and business strategy.",
+            "Cualli is engineering probiotics that sequester PFAS (\"forever chemicals\") in the gut. It spun out of UNC's 2025 iGEM project, where I led the wet lab team.",
+            "I'm Co-Founder & CFO (Oct 2026 to Present). Before that I was Co-Founder & Co-CTO (Jan 2026 to Oct 2026).",
           ],
           list: [
-            "$9,200 Funding: Raised in non-dilutive, equity-free funding.",
+            "Run Cualli's budget and fundraising; $10,700 raised in non-dilutive funding from 2 competitions and 2 1789 Student Venture Fund grants.",
+            "Led R&D on the proof of concept and core technology before the spinout.",
+            "3rd place at Carolina Pitch Fest (Oct 2026) and a Fall 2026 1789 Student Venture Fund award.",
           ],
         },
         {
@@ -139,6 +152,155 @@ export const projects: Project[] = [
       ],
       website: { label: "Our Website", href: "https://cualli.bio" },
       github: "https://github.com/chinmaysingh1/iGEMMATLAB.git",
+    },
+  },
+  {
+    id: "cbid-lymphedema",
+    tag: "Johns Hopkins CBID • Medical Device",
+    title: "Expanding Access to Surgical Lymphedema Treatment",
+    blurb:
+      "CBID team project, Jun 2026 to Present. Lymphovenous anastomosis (LVA) can treat lymphedema, but it takes supermicrosurgery skills most microsurgeons don't have. We're designing a device so more microsurgeons can offer it.",
+    tech: ["Needs-Finding", "Microsurgery", "Medical Device Design"],
+    glow: "blue",
+    size: "half",
+    modal: {
+      gradient: "blue",
+      tag: "CBID Team Project • Johns Hopkins • Jun 2026 to Present",
+      title: "Expanding Access to Surgical Lymphedema Treatment",
+      skills: [
+        "🩺 Clinical Shadowing",
+        "🗣️ Surgeon Interviews",
+        "🔍 Needs-Finding",
+        "⚖️ Concept Evaluation",
+      ],
+      sections: [
+        {
+          title: "The Need",
+          paragraphs: [
+            "After clinical immersion in microsurgery, peripheral nerve, and reconstructive surgery, our team chose lymphedema as our need. Lymphovenous anastomosis (LVA) can treat it, but the procedure takes supermicrosurgery skills most microsurgeons don't have. We're designing a device so more microsurgeons can offer it.",
+          ],
+        },
+        {
+          title: "What I've Done",
+          list: [
+            "180+ hours of clinical shadowing and 50+ surgeon interviews through the Hopkins program to define the need.",
+            "Mapped other specialties that could use the same device, including surgical oncology, gynecologic oncology, head and neck surgery, and interventional radiology.",
+            "Building an objective framework to evaluate and narrow our device concepts.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    id: "cbid-intelehealth",
+    tag: "Johns Hopkins CBID • Global Health",
+    title: "Bringing Musculoskeletal Rehabilitation Closer to Rural Indian Communities",
+    blurb:
+      "CBID global health project with Intelehealth, Jun 2026 to Present. Bringing joint and musculoskeletal care to rural patients through Intelehealth's telemedicine network. 80+ patient and clinician interviews across three sites in India.",
+    tech: ["Global Health", "Telemedicine", "iOS Prototyping", "Ethnography"],
+    glow: "purple",
+    size: "half",
+    modal: {
+      gradient: "purple",
+      tag: "CBID Global Health Project with Intelehealth • Jun 2026 to Present",
+      title: "Bringing Musculoskeletal Rehabilitation Closer to Rural Indian Communities",
+      skills: [
+        "🌏 Field Interviews",
+        "🧭 Ethnographic Research",
+        "📱 iOS Prototyping",
+        "🩺 Triage Design",
+      ],
+      sections: [
+        {
+          title: "The Project",
+          paragraphs: [
+            "A CBID global health team working with Intelehealth to bring joint and musculoskeletal care to rural patients through its telemedicine network.",
+          ],
+        },
+        {
+          title: "What I've Done",
+          list: [
+            "80+ patient and clinician interviews across three sites in India: rural Nashik (Peth and Surgana), urban Bangalore, and Gadchiroli with SEARCH.",
+            "Researched how culture, gender, health literacy, and cost shape care-seeking for joint pain, which fed the team's field plan.",
+            "Built the iPhone version of the team's rules-based triage prototype for frontline health workers, demoed to Intelehealth in Dec 2026.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    id: "gemma-intake",
+    tag: "AI/ML • Global Health",
+    title: "Multilingual Clinical Intake Model",
+    blurb:
+      "Final project, AI/ML in Global Health (Johns Hopkins), Sep 2026 to Dec 2026. A voice-based telehealth intake model that picks the next question from Intelehealth's Ayu clinical protocols and writes up a full history for the remote doctor. LoRA fine-tuned Gemma 4 E4B reached 99.3% full-turn accuracy vs. 90.7% for the base model, on synthetic data.",
+    tech: ["LLM Fine-Tuning", "LoRA", "Python", "Global Health"],
+    glow: "blue",
+    size: "full",
+    modal: {
+      gradient: "blue",
+      tag: "Final Project • AI/ML in Global Health • Johns Hopkins • Sep 2026 to Dec 2026",
+      title: "Multilingual Clinical Intake Model (Gemma 4 E4B)",
+      skills: [
+        "🧠 LoRA Fine-Tuning",
+        "🐍 Python",
+        "🗣️ Multilingual Speech Data",
+        "☁️ Google Colab",
+      ],
+      sections: [
+        {
+          title: "The Project",
+          paragraphs: [
+            "A voice-based intake model for telehealth. It takes what a patient says during a visit, picks the next question from Intelehealth's Ayu clinical protocols, and writes up a full history for the remote doctor. I presented it to Intelehealth's CEO and co-founders.",
+          ],
+        },
+        {
+          title: "Results",
+          list: [
+            "LoRA fine-tuned Gemma 4 E4B on ~15,600 synthetic spoken answers in English, Hindi, Marathi, and Spanish.",
+            "99.3% full-turn accuracy vs. 90.7% for the base model, and 98.7% on held-out chief complaints.",
+            "Results are on synthetic data. Built in Python on Google Colab.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    id: "capstone",
+    tag: "Engineering",
+    title: "Senior Design",
+    blurb:
+      "Project Lead. Built a haptic feedback glove and VR environment for neurorehabilitation after stroke.",
+    tech: ["ESP32", "C++", "Unreal Engine 5"],
+    glow: "purple",
+    size: "medium",
+    modal: {
+      gradient: "dark",
+      tag: "Electronics and Medical Device Design",
+      title: "Three Musketeers: A Haptic Feedback Glove for Neurorehabilitation",
+      image: "/assets/ThreeMusk.webp",
+      imageAlt: "Senior Design Team",
+      skills: ["🔌 ESP32 / C++", "🎮 Unreal Engine 5", "🖨️ 3D Printing", "⚙️ Servo Motors"],
+      sections: [
+        {
+          title: "Role: Team Lead & Environment Designer",
+          paragraphs: [
+            "Organized group and searched for unmet clinical needs within the space of neuroscience and brain-computer interfaces.",
+          ],
+        },
+        {
+          title: "Key Contributions",
+          list: [
+            "Established connections with multiple clinicians in areas of BCI research.",
+            "Established connection with Dr. Chad Bouton of the Northwell Feinstein Institute of Bioelectronic Medicine through Dr. Robert Langer.",
+            "Developed Proof of Concept in Unreal Engine 5, using Blueprints and Epic Games' Fab Asset Manager.",
+            "Developed bill of materials for supplies needed to develop haptic feedback glove.",
+            "Built the glove on an ESP-32 architecture with servo motors, power supplies, and extensive 3-D printing, handling the soldering and wiring and writing the firmware in C++ with PlatformIO.",
+            "Coordinated efforts to visit Bouton Lab in New York City, New York to learn more about their technologies and research, as well as how to establish tech to best assist the lab.",
+          ],
+        },
+      ],
+      github: "https://github.com/acastiller1212/UNCSeniorDesign2526.git",
     },
   },
   {
@@ -222,44 +384,6 @@ export const projects: Project[] = [
           ],
         },
       ],
-    },
-  },
-  {
-    id: "capstone",
-    tag: "Engineering",
-    title: "Senior Design",
-    blurb:
-      "Project Lead. Built a haptic feedback glove and VR environment for neurorehabilitation after stroke.",
-    tech: ["ESP32", "C++", "Unreal Engine 5"],
-    glow: "purple",
-    size: "medium",
-    modal: {
-      gradient: "dark",
-      tag: "Electronics and Medical Device Design",
-      title: "Three Musketeers: A Haptic Feedback Glove for Neurorehabilitation",
-      image: "/assets/ThreeMusk.webp",
-      imageAlt: "Senior Design Team",
-      skills: ["🔌 ESP32 / C++", "🎮 Unreal Engine 5", "🖨️ 3D Printing", "⚙️ Servo Motors"],
-      sections: [
-        {
-          title: "Role: Team Lead & Environment Designer",
-          paragraphs: [
-            "Organized group and searched for unmet clinical needs within the space of neuroscience and brain-computer interfaces.",
-          ],
-        },
-        {
-          title: "Key Contributions",
-          list: [
-            "Established connections with multiple clinicians in areas of BCI research.",
-            "Established connection with Dr. Chad Bouton of the Northwell Feinstein Institute of Bioelectronic Medicine through Dr. Robert Langer.",
-            "Developed Proof of Concept in Unreal Engine 5, using Blueprints and Epic Games' Fab Asset Manager.",
-            "Developed bill of materials for supplies needed to develop haptic feedback glove.",
-            "Built the glove on an ESP-32 architecture with servo motors, power supplies, and extensive 3-D printing, handling the soldering and wiring and writing the firmware in C++ with PlatformIO.",
-            "Coordinated efforts to visit Bouton Lab in New York City, New York to learn more about their technologies and research, as well as how to establish tech to best assist the lab.",
-          ],
-        },
-      ],
-      github: "https://github.com/acastiller1212/UNCSeniorDesign2526.git",
     },
   },
 ];
@@ -363,6 +487,16 @@ export const tickerSkills = [
   "Stem Cell Culture",
   "Antibody Engineering",
   "PyTorch",
+  "C++",
+  "ESP32",
+  "PlatformIO",
+  "IMU Sensor Fusion",
+  "Bluetooth Low Energy",
+  "LoRA Fine-Tuning",
+  "Customer Discovery",
+  "Clinical Needs-Finding",
+  "Risk Analysis",
+  "Verification Testing",
 ];
 
 export type TimelineEntry = {
@@ -376,15 +510,15 @@ export type TimelineEntry = {
 
 export const education: TimelineEntry[] = [
   {
-    date: "Jun 2026 — May 2027",
+    date: "Jun 2026 to May 2027",
     role: "Graduate Program",
     title: "Johns Hopkins University",
-    institution: "Center for Bioengineering Innovation and Design (CBID)",
-    body: "M.S.E. candidate in Bioengineering Innovation and Design, one of 23 students selected globally for this translational engineering program within the Johns Hopkins Department of Biomedical Engineering. Focus on clinical observation, global health inequities, and developing commercializable medical devices.",
+    institution: "Center for Bioengineering Innovation and Design (CBID) • GPA 4.0",
+    body: "One of 23 students selected worldwide for the CBID M.S.E. program in Biomedical Engineering. Clinical immersion in microsurgery, peripheral nerve, and reconstructive surgery: 180+ hours of clinical shadowing and 50+ surgeon interviews. Team need: lymphovenous anastomosis (LVA) for lymphedema that microsurgeons without supermicrosurgery training can perform. Global health project with Intelehealth on orthopedic care in rural India. Teaching Assistant, BME Design Team Program.",
     tech: ["Translational Engineering", "Medical Device Design", "Global Health"],
   },
   {
-    date: "Aug 2022 — May 2026",
+    date: "Aug 2022 to May 2026",
     role: "Undergraduate Program",
     title: "UNC Chapel Hill & NC State University",
     institution: "Lampe Joint Department of Biomedical Engineering",
@@ -392,7 +526,7 @@ export const education: TimelineEntry[] = [
     tech: ["Neuroengineering", "Synthetic Biology", "Data Science"],
   },
   {
-    date: "Aug 2020 — May 2022",
+    date: "Aug 2020 to May 2022",
     role: "High School",
     title: "North Carolina School of Science and Mathematics",
     institution: "High School Diploma",
@@ -403,7 +537,15 @@ export const education: TimelineEntry[] = [
 
 export const experience: TimelineEntry[] = [
   {
-    date: "Jan 2025 — May 2026",
+    date: "Aug 2026 to Present",
+    role: "Teaching Assistant",
+    title: "BME Design Team Program",
+    institution: "Johns Hopkins University • Baltimore, MD",
+    body: "Team Leaders Class TA and design team TA for the Johns Hopkins BME undergraduate design program. Support 18 student team leads across 16 design teams in the Team Leaders Class, and grade Team Leaders Class assignments, including project plans and budgets, alongside the other TAs and faculty. TA for 2 design teams, with weekly check-ins and biweekly desk reviews alongside their faculty mentors.",
+    tech: ["Design Reviews", "Mentorship", "Teaching"],
+  },
+  {
+    date: "Jan 2025 to May 2026",
     role: "Teaching Assistant",
     title: "Junior Design & Manufacturing (BMME 398)",
     institution:
@@ -412,7 +554,7 @@ export const experience: TimelineEntry[] = [
     tech: ["Unreal Engine 5", "VR", "Cell Culture", "Teaching"],
   },
   {
-    date: "Jan 2025 — May 2026",
+    date: "Jan 2025 to May 2026",
     role: "Undergraduate Researcher",
     title: "Sode Lab",
     institution:
@@ -426,7 +568,7 @@ export const experience: TimelineEntry[] = [
     ],
   },
   {
-    date: "Aug 2023 — May 2024",
+    date: "Aug 2023 to May 2024",
     role: "Peer Mentor",
     title: "How Cells Function (BIOL 103)",
     institution: "University of North Carolina at Chapel Hill",
@@ -434,7 +576,7 @@ export const experience: TimelineEntry[] = [
     tech: ["Peer Mentoring", "Cell Biology", "Teaching"],
   },
   {
-    date: "Dec 2022 — Dec 2024",
+    date: "Dec 2022 to Dec 2024",
     role: "Undergraduate Researcher",
     title: "Stein Lab",
     institution: "University of North Carolina at Chapel Hill",
@@ -442,14 +584,14 @@ export const experience: TimelineEntry[] = [
     tech: ["Stem Cells", "3-D Brain Organoids"],
   },
   {
-    date: "Jun 2022 — Dec 2024",
+    date: "Jun 2022 to Dec 2024",
     role: "Undergraduate Researcher",
     title: "Zylka Lab",
     institution: "University of North Carolina at Chapel Hill",
     body: "Studied effects of spinal macrophages on nociceptive pain. Induced cytokine secretion via agonist antibodies and quantified results using Fiji and ImageJ. Quantified cell counts in sex-specific RAG induction of mouse spinal cords. Examined effects of azoxystrobin on mice brains.",
   },
   {
-    date: "Aug 2021 — Dec 2022",
+    date: "Aug 2021 to Dec 2022",
     role: "Research Intern",
     title: "Troester Lab",
     institution: "University of North Carolina at Chapel Hill",
@@ -490,18 +632,17 @@ export const awards: Award[] = [
     featured: true,
   },
   {
-    icon: "🏆",
-    title: "Grand Prize Winner",
-    org: "NC State VenturePack 2025",
-    detail: "Won $12,000 in non-dilutive funding for KAIRS.",
-    tier: "gold",
+    icon: "🥈",
+    title: "2nd Place and People's Choice",
+    org: "UNC Gillings Pitch Competition 2026",
+    detail: "Judges' 2nd place plus the audience vote for KAIRS. UNC Gillings School of Global Public Health, Nov 2026.",
+    tier: "silver",
   },
   {
-    icon: "🥈",
-    title: "2nd Place Global",
-    org: "BMES/Medtronic Design Comp",
-    detail: "AI/ML in Sports Injury Treatment track.",
-    tier: "silver",
+    icon: "🥉",
+    title: "3rd Place",
+    org: "Carolina Pitch Fest 2026",
+    detail: "Placed third with Cualli. Innovate Carolina, Oct 2026.",
   },
   {
     icon: "🌍",
@@ -517,15 +658,36 @@ export const awards: Award[] = [
   },
   {
     icon: "🎤",
-    title: "Audience Choice Award",
+    title: "Viewer's Choice Award",
     org: "Luby Pitch Competition 2026",
-    detail: "Voted favorite pitch at Innovate Carolina's competition.",
+    detail: "Won $15,000 for KAIRS at Innovate Carolina's Joan and Chester Luby Pitch Competition, Apr 2026.",
+  },
+  {
+    icon: "🧬",
+    title: "iGEM Gold Medal",
+    org: "iGEM Grand Jamboree 2025",
+    detail: "UNC iGEM (became Cualli). Wet Lab Team Lead; presented at the Grand Jamboree in Paris.",
+    tier: "gold",
+  },
+  {
+    icon: "🏆",
+    title: "Grand Prize Winner",
+    org: "NC State VenturePack 2025",
+    detail: "Won $12,000 in non-dilutive funding for KAIRS.",
+    tier: "gold",
   },
   {
     icon: "🗳️",
     title: "Audience Choice",
     org: "NC State VenturePack 2025",
     detail: "Voted best startup by audience.",
+  },
+  {
+    icon: "🥈",
+    title: "2nd Place Global",
+    org: "BMES/Medtronic Design Comp",
+    detail: "AI/ML in Sports Injury Treatment track.",
+    tier: "silver",
   },
   {
     icon: "💡",
@@ -583,5 +745,6 @@ export const hardwareProjects: Project[] = [
 export const heroStats = [
   { num: "$55.4k", label: "Funding Won" },
   { num: "5+", label: "Years Research" },
-  { num: "1st", label: "Runner-up at Collegiate Inventors Competition" },
+  { num: "Runner-up", label: "2026 Collegiate Inventors Competition" },
+  { num: "100+", label: "Customer Discovery Interviews" },
 ];
