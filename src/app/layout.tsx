@@ -24,11 +24,11 @@ const OG_IMAGE = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Chinmay Singh — Biomedical Engineer & Entrepreneur",
+    default: "Chinmay Singh: Medical Devices, KAIRS, Johns Hopkins CBID",
     template: "%s — Chinmay Singh",
   },
   description:
-    "Portfolio of Chinmay Singh — Biomedical Engineer, Researcher, and co-founder of Cualli, a synthetic-biology venture building programmable probiotics for PFAS degradation and internal remediation. Co-Founder of KAIRS. M.S.E. candidate at Johns Hopkins CBID and UNC Chapel Hill BME alum.",
+    "Chinmay Singh is a biomedical engineer building medical devices. M.S.E. student at Johns Hopkins CBID, Co-Founder of KAIRS, a wearable knee rehab sleeve, and Co-Founder of Cualli, which engineers probiotics that sequester PFAS in the gut.",
   applicationName: "Chinmay Singh Portfolio",
   keywords: [
     "Chinmay Singh",
@@ -70,15 +70,15 @@ export const metadata: Metadata = {
     siteName: "Chinmay Singh",
     locale: "en_US",
     url: "/",
-    title: "Chinmay Singh — Biomedical Engineer & Entrepreneur",
+    title: "Chinmay Singh: Medical Devices, KAIRS, Johns Hopkins CBID",
     description:
-      "Portfolio of Chinmay Singh, Biomedical Engineer, Researcher, and Co-Founder of KAIRS.",
+      "Chinmay Singh is a biomedical engineer building medical devices. M.S.E. student at Johns Hopkins CBID, Co-Founder of KAIRS, a wearable knee rehab sleeve, and Co-Founder of Cualli, which engineers probiotics that sequester PFAS in the gut.",
     images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Chinmay Singh — Biomedical Engineer",
-    description: "Bridging the gap between biology and technology.",
+    title: "Chinmay Singh: Medical Devices, KAIRS, Johns Hopkins CBID",
+    description: "Chinmay Singh is a biomedical engineer building medical devices. M.S.E. student at Johns Hopkins CBID, Co-Founder of KAIRS, a wearable knee rehab sleeve, and Co-Founder of Cualli, which engineers probiotics that sequester PFAS in the gut.",
     images: [OG_IMAGE],
   },
 };
