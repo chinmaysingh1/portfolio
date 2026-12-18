@@ -746,5 +746,5 @@ export const heroStats = [
   { num: "$55.4k", label: "Funding Won" },
   { num: "5+", label: "Years Research" },
   { num: "Runner-up", label: "2026 Collegiate Inventors Competition" },
-  { num: "100+", label: "Customer Discovery Interviews" },
+  { num: "200+", label: "Customer Discovery Interviews" },
 ];
